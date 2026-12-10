@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-10
+
 ### Added
 
 - First version of the MVG (Munich) integration: one device per configured station (minutes to the next departure, its delay, next line and destination), read from the public MVG API.
@@ -20,4 +22,5 @@ the notes of the version's GitHub Release.
 
 - The demo devices, scene entries, widget and weather provider of the template.
 
-[Unreleased]: https://github.com/gboulvin/gladys-mvg-munich/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-mvg-munich/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-mvg-munich/releases/tag/v1.1.0
