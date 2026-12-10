@@ -2,7 +2,7 @@
 
 Next public transport departures in Munich (MVG): subway, tram, bus
 
-_Intégration MVG (Munich) pour Gladys Assistant._
+_Prochains départs des transports de Munich (MVG) pour Gladys Assistant._
 
 An external integration for [Gladys Assistant](https://gladysassistant.com), built with the official SDK [`@gladysassistant/integration-sdk`](https://github.com/GladysAssistant/integration-sdk-js) (`^0.16.1`), from the [official JavaScript template](https://github.com/GladysAssistant/integration-template-js).
 

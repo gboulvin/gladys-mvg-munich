@@ -1,21 +1,27 @@
 # MVG (Munich)
 
-Intégration MVG (Munich) pour Gladys Assistant.
+Prochains départs des transports de Munich (MVG) : métro, tram, bus
 
 ## Installation
 
-1. Dans Gladys, ouvrez **Intégrations**, puis le store des intégrations externes.
+1. Dans Gladys, ouvrez **Intégrations**, puis le catalogue des intégrations externes.
 2. Cherchez **MVG (Munich)** et cliquez sur **Installer**.
-3. Attendez que le conteneur démarre : l'intégration apparaît dans la liste.
+3. Attendez le démarrage du conteneur : l'intégration apparaît dans la liste.
 
 ## Configuration
 
-Ouvrez l'onglet **Configuration** de l'intégration et remplissez les champs demandés. Chaque champ est expliqué directement à l'écran. Enregistrez : l'intégration se connecte et affiche son état.
+Ouvrez l'onglet **Configuration**. Saisissez le ou les noms de station dans **Stations**, séparés par `;` (ex. `Marienplatz; Sendlinger Tor`), puis choisissez si besoin un type de transport, un filtre de destination et le retard à partir duquel une alerte se déclenche. Cliquez sur **Tester la connexion à MVG** pour vérifier. Le service est public : ni compte ni clé d'API. Il ne couvre que Munich (Allemagne) et demande un accès Internet (cloud).
 
 ## Utilisation
 
-Les appareils trouvés par l'intégration apparaissent dans Gladys. Vous pouvez les ajouter à vos tableaux de bord et les utiliser dans vos scènes.
+Lancez un **scan** : chaque station devient un appareil avec trois valeurs : minutes avant le prochain départ, son retard, et la ligne et la destination suivantes. Ajoutez-les à vos tableaux de bord et scènes. Les données sont rafraîchies chaque minute par défaut.
+
+## Scènes et tableaux de bord
+
+- **Déclencheurs** : _Départ retardé_ (retard d'au moins le nombre de minutes configuré) et _Départ supprimé_, chacun émis une fois par départ. Filtrez par station, type de transport ou ligne ; la scène reçoit la station, la destination, le retard et les minutes.
+- **Action** : _Obtenir le prochain départ_ lit en direct le prochain départ d'une station (la première configurée si vide), éventuellement pour une ligne ou une destination, et renvoie `found`, `station`, `line`, `destination`, `minutes` et `delay_minutes`.
+- **Widget** : _Prochains départs_ liste les prochains départs de la première station avec retards et suppressions, et un bouton d'actualisation.
 
 ## Aide
 
-Une question ou un problème ? Posez-la sur le [forum de la communauté Gladys](https://community.gladysassistant.com) ou ouvrez une issue sur le [dépôt GitHub](https://github.com/gboulvin/gladys-mvg-munich/issues).
+Une question ou un problème ? Demandez sur le [forum de la communauté Gladys](https://community.gladysassistant.com) ou ouvrez une issue sur le [dépôt GitHub](https://github.com/gboulvin/gladys-mvg-munich/issues).

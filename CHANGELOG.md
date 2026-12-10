@@ -12,6 +12,12 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the MVG (Munich) integration, created from the Gladys JavaScript template.
+- First version of the MVG (Munich) integration: one device per configured station (minutes to the next departure, its delay, next line and destination), read from the public MVG API.
+- Scene triggers `departure_delayed` and `departure_cancelled`, scene action `get_next_departure`, and the `next_departures` dashboard widget.
+- Configuration test action, `de` and `es` texts, user documentation in four languages and a dedicated cover.
+
+### Removed
+
+- The demo devices, scene entries, widget and weather provider of the template.
 
 [Unreleased]: https://github.com/gboulvin/gladys-mvg-munich/commits/main
